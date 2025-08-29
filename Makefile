@@ -4,4 +4,6 @@ gen-complete-demo:
 
 .PHONY: check-generated-files
 check-generated-files:
-	make -C deploy/kubernetes docker-check-complete-demo
+	make -C deploy/kubernetes docker-check-complete-demio
+
+echo "created by nawazish"
